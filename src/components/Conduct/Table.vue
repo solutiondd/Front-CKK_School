@@ -127,7 +127,7 @@ const selectedDetail = ref({})
 const currentPage = ref(1)
 const itemsPerPage = 3
 const teacherMaxPositiveScore = 10
-const sortOrder = ref('desc') // 'desc' = ล่าสุดขึ้นก่อน, 'asc' = เก่าสุดขึ้นก่อน
+const sortOrder = ref('desc') 
 
 const teacherIdFromToken = computed(() => {
     const token = auth.token || localStorage.getItem('token') || ''

@@ -39,3 +39,4 @@ export function countAbsentDates(schoolDates, ...accountedDateSets) {
     const accountedDates = new Set(accountedDateSets.flatMap((dates) => [...dates]))
     return [...schoolDates].filter((date) => !accountedDates.has(date)).length
 }
+

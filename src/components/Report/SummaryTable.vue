@@ -14,7 +14,6 @@
 
         <div v-if="statsError" class="alert alert-error">{{ statsError }}</div>
 
-        <!-- Desktop Table (md ขึ้นไป) -->
         <div class="hidden md:block bg-base-100 rounded-lg shadow-lg overflow-x-auto">
             <table class="table table-zebra w-full">
                 <thead>
